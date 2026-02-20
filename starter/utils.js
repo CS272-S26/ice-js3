@@ -1,14 +1,26 @@
 /**
- * Gets the number of an input if it exists, otherwise returns null
- * @param {string} name the ID of the HTML element
- * @returns {number || null} the input as a number, or null if empty
+ * Gets the number in the Number 1 input box.
+ * @returns The number if it exists, else null
  */
-function getNumberInput(name) {
-    const val = document.getElementById(name).value;
-    if (val === '') {
+function getNum1() {
+    const inp = document.getElementById('num1').value.trim();
+    if (inp === '') {
         return null;
     } else {
-        return parseFloat(val);
+        return parseFloat(inp);
+    }
+}
+
+/**
+ * Gets the number in the Number 2 input box.
+ * @returns The number if it exists, else null
+ */
+function getNum2() {
+    const inp = document.getElementById('num2').value.trim();
+    if (inp === '') {
+        return null;
+    } else {
+        return parseFloat(inp);
     }
 }
 

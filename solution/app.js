@@ -6,8 +6,8 @@ console.log("Hello world!");
  * alert the user to complete the form instead.
  */
 function calculate() {
-    let n1 = getNumberInput("num1");
-    let n2 = getNumberInput("num2");
+    let n1 = getNum1();
+    let n2 = getNum2();
     let op = getOperation();
 
     if (n1 === null || n2 === null) {
