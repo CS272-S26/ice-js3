@@ -6,11 +6,27 @@ console.log("Hello world!");
  * alert the user to complete the form instead.
  */
 function calculate() {
-    let n1 = getNum1();
-    let n2 = getNum2();
-    let op = getOperation();
-
-    alert("I should do a calculation!");
+    const n1 = getNum1();
+    const n2 = getNum2();
+    const op = getOperation();
+    
+    if (n1 === null || n2 === null) {
+        alert("Please complete the missing number(s)!");
+    } else {
+        let result;
+        if (op === "Add") {
+            result = n1 + n2;
+        } else if (op === "Subtract") {
+            result = n1 - n2;
+        } else if (op === "Multiply") {
+            result = n1 * n2;
+        } else if (op === "Divide") {
+            result = n1 / n2;
+        } else {
+            result = 0; // This should never happen!
+        }
+        alert(`The answer is ${result}`);
+    }
 }
 
 /**
